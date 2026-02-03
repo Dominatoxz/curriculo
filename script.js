@@ -6,36 +6,36 @@ const botao = document.getElementById('instagram');
 
 const botao2 = document.getElementById('whatsapp');
 
-        botao.addEventListener('click', function () {
-             window.open ('https://www.instagram.com/mthdominato_fx?igsh=amZibjA4ODYwd3Zu&utm_source=qr', '_blank');
+        botao2.addEventListener('click', function () {
+             window.open ('https://wa.me/+5524992788296', '_blank');
         });
     
 const botao3 = document.getElementById('email');
 
-        botao.addEventListener('click', function () {
-             window.open ('https://www.instagram.com/mthdominato_fx?igsh=amZibjA4ODYwd3Zu&utm_source=qr', '_blank');
+        botao3.addEventListener('click', function () {
+             window.open ('mailto:dominatomatheus06@gmail.com', '_blank');
         });
 
 const botao4 = document.getElementById('pokedex');
 
-    botao.addEventListener('click', function () {
+    botao4.addEventListener('click', function () {
          window.open ('https://dominatoxz.github.io/Pokedex/', '_blank');
     });
 
 const botao5 = document.getElementById('portifolio');
 
-    botao.addEventListener('click', function () {
+    botao5.addEventListener('click', function () {
          window.open ('https://dominatoxz.github.io/Portiflio/', '_blank');
     });
 
 const botao6 = document.getElementById('login');
 
-    botao.addEventListener('click', function () {
+    botao6.addEventListener('click', function () {
          window.open ('https://dominatoxz.github.io/TelaLogin/', '_blank');
     });
 
 const botao7 = document.getElementById('Layout');
 
-    botao.addEventListener('click', function () {
-         window.open ('https://www.instagram.com/mthdominato_fx?igsh=amZibjA4ODYwd3Zu&utm_source=qr', '_blank');
+    botao7.addEventListener('click', function () {
+         window.open ('https://dominatoxz.github.io/site_cards/', '_blank');
     });
