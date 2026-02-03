@@ -117,8 +117,8 @@ button img{
     transform: scale(1.1);
 }
 
-.whatsapp{
-    background-color:#25D366;
+.github{
+    background-color: black;
     color: white;
     padding: 12px 24px;
     border: none;
@@ -129,12 +129,12 @@ button img{
     transition: all 0.3s;
 }
 
-.whatsapp:hover {
+.github:hover {
     transform: scale(1.1);
 }
 
-.email{
-    background-color: #D50F25;
+.linkedin{
+    background-color: #0e76a8;
     color: white;
     padding: 12px 24px;
     border: none;
@@ -146,7 +146,7 @@ button img{
 
 }
 
-.email:hover {
+.linkedin:hover {
     transform: scale(1.1);
 }
 

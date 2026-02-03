@@ -4,16 +4,16 @@ const botao = document.getElementById('instagram');
             window.open ('https://www.instagram.com/mthdominato_fx?igsh=amZibjA4ODYwd3Zu&utm_source=qr', '_blank');
         });
 
-const botao2 = document.getElementById('whatsapp');
+const botao2 = document.getElementById('github');
 
         botao2.addEventListener('click', function () {
-             window.open ('https://wa.me/+5524992788296', '_blank');
+             window.open ('https://github.com/Dominatoxz', '_blank');
         });
     
-const botao3 = document.getElementById('email');
+const botao3 = document.getElementById('linkedin');
 
         botao3.addEventListener('click', function () {
-             window.open ('mailto:dominatomatheus06@gmail.com', '_blank');
+             window.open ('https://www.linkedin.com/feed/', '_blank');
         });
 
 const botao4 = document.getElementById('pokedex');
