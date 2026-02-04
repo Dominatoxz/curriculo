@@ -68,6 +68,23 @@ section img{
     margin-top: 1rem;
 }
 
+.habilidades{
+    display: flex;
+    max-width: 1900px;
+}
+
+.habilidades section{
+    width: 1900px;
+}
+
+
+.habilidades ul{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+
 button{
     background: rgba(255, 255, 255, 0.2);
     color: white;
@@ -82,7 +99,7 @@ button{
     height: 100px;
 }
 
-#servicos button:hover{
+#titulo-servicos button:hover{
     background-color: rgb(181, 28, 28);
     transform: scale(1.05);
 

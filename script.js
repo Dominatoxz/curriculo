@@ -39,3 +39,4 @@ const botao7 = document.getElementById('Layout');
     botao7.addEventListener('click', function () {
          window.open ('https://dominatoxz.github.io/site_cards/', '_blank');
     });
+
